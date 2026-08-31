@@ -1,0 +1,16 @@
+{
+  "name": "LUNÉA — цветочная студия",
+  "short_name": "LUNÉA",
+  "lang": "ru",
+  "start_url": "/lunea-flowers/",
+  "display": "standalone",
+  "background_color": "#f7f3ed",
+  "theme_color": "#32141e",
+  "icons": [
+    {
+      "src": "/lunea-flowers/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
